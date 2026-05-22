@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -m pip install openpyxl pandas)",
+      "Bash(where python *)",
+      "Bash(C:\\\\Python312\\\\python.exe -m pip install openpyxl --target=\"C:\\\\Python312\\\\Lib\\\\site-packages\" --upgrade)",
+      "PowerShell(C:\\\\Python312\\\\python.exe -m pip install openpyxl 2>&1)"
+    ]
+  }
+}
